@@ -1,0 +1,24 @@
+{
+  "name": "may2026_playwrightsessionscode",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShashikantBodke/May2026_PlaywrightSessionsCode.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ShashikantBodke/May2026_PlaywrightSessionsCode/issues"
+  },
+  "homepage": "https://github.com/ShashikantBodke/May2026_PlaywrightSessionsCode#readme",
+  "dependencies": {
+    "playwright": "^1.65.0"
+  }
+}
